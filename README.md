@@ -1,16 +1,30 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Atul 👋</h1>
+<p align="center">
+  <b>B.Tech CSE (AI & ML) @ Presidency University, Bengaluru</b><br/>
+  I build applied ML projects in NLP and computer vision, and I show up at a lot of hackathons.
+</p>
 
-<!--
-**atulmohank/atulmohank** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+</p>
 
-Here are some ideas to get you started:
+### 🚀 Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+|---|---|
+| [**DepthWizard**](https://github.com/atulmohank/depthwizard-sih2026) | Satellite image → building height map → interactive 3D city (SIH 2026) |
+| [**Video Anomaly Detection**](https://github.com/atulmohank/video-anomaly-detection-ucsd-ped2) | Spots unusual events in surveillance video with Conv-AE and MemAE on UCSD Ped2 |
+| [**Emotion Detection**](https://github.com/atulmohank/Emotion-Detection-Using-ML-and-RNN) | Compares word embeddings, classical ML and RNNs for emotion detection in text |
+| [**Redline Rookie**](https://github.com/atulmohank/redline-rookie) | Can I trust this battery-swap station's count right now? (Configure 2026) |
+
+### 🌱 Currently
+- Exploring deep learning for computer vision and NLP
+- Building things at hackathons and sharpening my DSA
+
+### 📫 Reach me
+Open an issue on any repo, or connect with me here on GitHub.
